@@ -1,0 +1,17 @@
+{
+  "name": "trekking-system",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix FE run dev:local",
+    "build": "npm --prefix FE run build",
+    "typecheck": "npm --prefix FE run typecheck",
+    "verify:ui": "npm --prefix FE run verify:ui",
+    "dev:backend": "npm --prefix BE run dev",
+    "mobile": "npm --prefix Mobile run start:lan",
+    "mobile:web": "npm --prefix Mobile run web -- --port 8081",
+    "mobile:android": "npm --prefix Mobile run android",
+    "mobile:typecheck": "npm --prefix Mobile run typecheck",
+    "mobile:test": "npm --prefix Mobile test"
+  }
+}

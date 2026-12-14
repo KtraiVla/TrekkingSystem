@@ -1,0 +1,8 @@
+.backups/
+FE/node_modules/
+FE/dist/
+FE/verification/
+BE/node_modules/
+BE/logs/
+BE/.env
+*.log

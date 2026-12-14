@@ -1,0 +1,218 @@
+.trip-members-wrapper {
+  background-color: #F5F1E8;
+  color: #1F2933;
+  font-family: 'DM Sans', 'Inter', sans-serif;
+  min-height: calc(100vh - 72px);
+  padding-bottom: 80px;
+}
+
+.members-header-section {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #D7DDD6;
+  padding: 48px 32px;
+}
+
+.members-header-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.members-header-content h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #17231C;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.trip-subtitle {
+  font-size: 16px;
+  color: #667085;
+  margin-bottom: 32px;
+  font-weight: 500;
+}
+
+.members-stats {
+  display: flex;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1F2933;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #667085;
+}
+
+.stat-organizer .stat-value {
+  color: #314B3A;
+}
+
+.members-main-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 48px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.members-section h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #17231C;
+  margin-bottom: 24px;
+}
+
+/* Request Cards */
+.request-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.request-card {
+  background-color: #FFFFFF;
+  border: 1px solid #D7DDD6;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.avatar-req1 { background-color: #C85C3D; }
+.avatar-req2 { background-color: #527A9E; }
+.avatar-org { background-color: #17231C; }
+.avatar-alt1 { background-color: #3F7D58; }
+.avatar-alt2 { background-color: #B7791F; }
+.avatar-alt3 { background-color: #314B3A; }
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1F2933;
+}
+
+.req-date, .joined-date {
+  font-size: 14px;
+  color: #98A2B3;
+}
+
+.req-message {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #667085;
+  background-color: #F8FAF7;
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 3px solid #D7DDD6;
+}
+
+.req-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.req-actions .ds-btn {
+  height: 40px;
+  padding: 0 20px;
+  font-size: 14px;
+}
+
+/* Member List */
+.member-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.member-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background-color: #FFFFFF;
+  border: 1px solid #D7DDD6;
+  border-radius: 12px;
+  transition: border-color 0.2s ease;
+}
+
+.member-row:hover {
+  border-color: #98A2B3;
+}
+
+.organizer-row {
+  background-color: #F8FAF7; /* Subtle distinct background */
+  border-color: #C1D4C8;
+}
+
+.role-dot {
+  margin: 0 6px;
+  color: #98A2B3;
+}
+
+.role-text {
+  color: #314B3A;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.badge-status {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.badge-success {
+  background-color: #E2F2E9;
+  color: #276749;
+}
+
+.badge-pending {
+  background-color: #FEF3C7;
+  color: #92400E;
+}
+
+.ds-divider-small {
+  border: 0;
+  height: 1px;
+  background-color: #D7DDD6;
+}

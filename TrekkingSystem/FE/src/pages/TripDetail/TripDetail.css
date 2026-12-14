@@ -1,0 +1,242 @@
+.trip-detail-wrapper {
+  background-color: #F5F1E8;
+  color: #1F2933;
+  font-family: 'DM Sans', 'Inter', sans-serif;
+  padding-bottom: 80px;
+}
+
+.trip-detail-hero {
+  height: 45vh;
+  min-height: 300px;
+  max-height: 500px;
+  width: 100%;
+}
+
+.trip-detail-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.trip-detail-content-section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 64px;
+  padding: 64px 32px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .trip-detail-content-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+.trip-header-info {
+  margin-bottom: 48px;
+}
+
+.trip-header-info h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #17231C;
+  line-height: 1.1;
+  margin-bottom: 16px;
+  letter-spacing: -1px;
+}
+
+.trip-meta-large {
+  font-size: 18px;
+  color: #667085;
+  font-weight: 500;
+}
+
+.trip-organizer-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px;
+  background-color: #FFFFFF;
+  border: 1px solid #D7DDD6;
+  border-radius: 12px;
+  margin-bottom: 48px;
+}
+
+.org-profile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.org-avatar {
+  width: 48px;
+  height: 48px;
+  font-size: 18px;
+}
+
+.org-label {
+  font-size: 14px;
+  color: #667085;
+}
+
+.org-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1F2933;
+}
+
+.trip-description h2, .trip-itinerary h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #17231C;
+  margin-bottom: 24px;
+}
+
+.trip-description p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #1F2933;
+  margin-bottom: 16px;
+}
+
+.ds-divider {
+  border: 0;
+  height: 1px;
+  background-color: #D7DDD6;
+  margin: 64px 0;
+}
+
+.ds-divider-small {
+  border: 0;
+  height: 1px;
+  background-color: #F5F1E8;
+  margin: 24px 0;
+}
+
+.itinerary-day {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+.day-marker {
+  font-size: 16px;
+  font-weight: 700;
+  color: #17231C;
+  padding: 8px 16px;
+  background-color: #E9DFC9;
+  border-radius: 8px;
+  height: fit-content;
+  white-space: nowrap;
+}
+
+.day-content h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1F2933;
+  margin-bottom: 12px;
+}
+
+.day-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #667085;
+}
+
+@media (max-width: 640px) {
+  .itinerary-day {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+/* SIDEBAR */
+.sticky-sidebar {
+  position: sticky;
+  top: 100px;
+}
+
+.sidebar-card {
+  background-color: #FFFFFF;
+  border: 1px solid #D7DDD6;
+  border-radius: 16px;
+  padding: 32px;
+}
+
+.sidebar-budget {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.budget-label {
+  font-size: 15px;
+  color: #667085;
+}
+
+.budget-val {
+  font-size: 28px;
+  font-weight: 700;
+  color: #17231C;
+}
+
+.budget-note {
+  font-size: 14px;
+  color: #10b981;
+  font-weight: 500;
+}
+
+.sidebar-members {
+  margin-bottom: 32px;
+}
+
+.members-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.members-label {
+  font-size: 15px;
+  color: #1F2933;
+  font-weight: 600;
+}
+
+.members-count {
+  font-size: 15px;
+  color: #667085;
+}
+
+.members-avatars {
+  display: flex;
+  gap: 8px;
+}
+
+.avatar-alt1 { background-color: #3F7D58; }
+.avatar-alt2 { background-color: #B7791F; }
+.avatar-alt3 { background-color: #1F2933; }
+.avatar-empty {
+  background-color: #F5F1E8;
+  color: #98A2B3;
+  border: 1px dashed #D7DDD6;
+}
+
+.btn-join {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.sidebar-share {
+  text-align: center;
+}
+
+.btn-text {
+  background: transparent;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: #667085;
+  cursor: pointer;
+}
+.btn-text:hover { color: #17231C; }

@@ -1,0 +1,160 @@
+/* Shared readable type scale. Loaded last so public pages, dialogs and Admin agree. */
+:root {
+  --type-body: 1.0625rem;
+  --type-control: 1rem;
+  --type-detail: .9375rem;
+  --type-meta: .875rem;
+  --type-caption: .8125rem;
+  --motion-fast: 180ms;
+  --motion-medium: 280ms;
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+}
+body { font-size:var(--type-body); line-height:1.65; }
+button,input,select,textarea { font-family:var(--font-body); }
+.navbar nav { font-size:var(--type-control); }
+.button,.wr-app .button,.wr-modal .button { font-size:var(--type-control); }
+.wr-app .wr-button-s,.wr-modal .wr-button-s { font-size:var(--type-meta); min-height:40px; }
+.wr-app .wr-button-l,.wr-modal .wr-button-l { font-size:var(--type-body); }
+.eyebrow { font-size:var(--type-caption); line-height:1.7; }
+.hero-copy p { font-size:1.125rem; }
+.hero-index small,.destination-number,.image-caption,.wr-cover-caption { font-size:.75rem; }
+.search-field small,.trip-topline,.trip-status,.destination-copy>span,.story-meta { font-size:var(--type-caption); }
+.search-field strong { font-size:var(--type-control); }
+.section-intro p,.manifesto-content>div>p,.how-heading p,.cta-copy p { font-size:var(--type-body); line-height:1.75; }
+.trip-body h3 { font-size:1.4375rem; line-height:1.4; min-height:64px; }
+.trip-facts,.members,.host span,.story-byline span,.mini-author { font-size:var(--type-meta); }
+.host small,.story-byline small { font-size:var(--type-caption); color:var(--text-secondary); }
+.members,.search-field small,.trip-topline span:last-child,.story-meta,.benefits small,.illustrative-note { color:var(--text-secondary); }
+.card-link,.destination-copy p,.step p,.story-feature-copy>p,.benefits small { font-size:var(--type-detail); line-height:1.7; }
+.benefits strong { font-size:var(--type-body); }
+.story-small h3 { font-size:1.25rem; line-height:1.45; }
+.story-small>div { min-width:0; }
+.illustrative-note,.footer-brand>span,.footer-bottom { font-size:var(--type-caption); line-height:1.7; }
+.footer-links a,.footer-social a { font-size:var(--type-detail); }
+.footer-main h4 { font-size:var(--type-meta); }
+
+/* Text hierarchy: body 16–17px, detail 15px, metadata 13–14px. */
+.wr-app p,.wr-modal p { line-height:1.75; }
+.wr-title p,.wa-title p,.wr-location-body p,.wr-post-copy>p,.wr-review p,
+.wr-timeline p,.wr-highlight p,.wr-profile-heading p,.wr-auth-form>p,
+.wr-notification p,.wr-member-row p,.wa-reading p { font-size:var(--type-body); }
+.wr-app .wr-small,.wr-modal .wr-small,.wr-breadcrumb,.wr-person small,
+.wr-field small,.wr-review-date,.wr-members-preview small,.wr-metrics small,
+.wr-member-row small,.wr-pack-row small,.wr-expense-row small,.wr-request-row small,
+.wr-notification small,.wr-plan-metrics span,.wr-profile-stats span,
+.wr-workspace-role,.wr-cost-summary small,.wr-review-summary p { font-size:var(--type-meta); line-height:1.65; }
+.wr-app .text-link,.wr-modal .text-link,.wr-card-actions,.wr-detail-meta,
+.wr-facts dt,.wr-facts dd,.wr-metrics strong,.wr-members-preview a,
+.wr-workspace-title p,.wr-mini-trip p,.wr-preview-items>div,
+.wr-pack-row>span:not(.wr-badge),.wr-expense-row p,.wr-request-row p,
+.wr-form-aside p,.wr-form-aside li,.wr-tip p,.wr-note-strip p,
+.wr-author-note p,.wr-schedule-layout aside p,.wr-results-heading,
+.wr-checkbox,.wr-settings>nav button,.wr-row-actions button { font-size:var(--type-detail); }
+.wr-person strong,.wr-member-row strong,.wr-pack-row strong,.wr-expense-row strong { font-size:var(--type-control); }
+.wr-app .wr-panel-heading .text-link { font-size:var(--type-meta); }
+.wr-app .wr-badge,.wr-modal .wr-badge,.wr-chips button,.wr-rating,
+.wr-timeline time,.wr-cost-summary span,.wr-stepper li { font-size:var(--type-caption); }
+.wr-stepper li { color:var(--text-secondary); }
+.wr-stepper li.active { color:var(--forest); }
+.wr-app .wr-tabs a,.wr-app .wr-tabs button { font-size:var(--type-control); padding-block:17px; }
+.wr-field>label,.wr-field>span { font-size:var(--type-detail); line-height:1.6; }
+.wr-field input,.wr-field select,.wr-field textarea,.wr-searchbox input,
+.wr-results-heading select { font-size:var(--type-control); line-height:1.5; }
+.wr-field input[type=file] { font-size:var(--type-meta); }
+.wr-field input:not([type=checkbox]):not([type=radio]),.wr-field select { min-height:48px; }
+.wr-error,.wr-alert,.wr-toast { font-size:var(--type-detail); line-height:1.65; }
+.wr-app .wr-demo-note { font-size:var(--type-caption)!important; line-height:1.7; }
+.wr-member-row .button,.wr-profile-heading>.button,.wr-demo-roles .button { font-size:var(--type-meta); }
+.wr-app .wr-notification h3 { font-size:1.125rem; line-height:1.5; }
+.wr-app .wr-request-row h3 { font-size:1.1875rem; line-height:1.45; }
+.wr-reading p { font-size:1.125rem; line-height:1.9; }
+.wr-reading .wr-lead { font-size:1.375rem; }
+.wr-token p,.wr-kit-spacing div,.wr-rating-bars>div,.wr-guest-links { font-size:var(--type-meta); }
+
+/* Admin tables keep their own horizontal scroll instead of compressing labels. */
+.wa-sidebar nav a { font-size:var(--type-detail); padding-inline:10px; gap:10px; }
+.wa-nav-heading,.wa-sidebar-bottom small,.wa-top-eyebrow,.wa-shell .eyebrow { font-size:.75rem; }
+.wa-sidebar-bottom>a,.wa-top-account>button,.wa-top-account>div small { font-size:var(--type-caption); }
+.wa-top-account>div strong,.wa-topbar>div:first-of-type>strong { font-size:var(--type-detail); }
+.wa-metric-label,.wa-distribution>div>div:first-child { font-size:var(--type-detail); }
+.wa-metrics small,.wa-report-preview small,.wa-footnote,.wa-image-cell small,
+.wa-cell-sub,.wa-table-bottom>span,.wa-table-caption>span,.wa-report-steps small,
+.wa-decision small,.wa-shell .wa-table-hint { font-size:var(--type-caption); }
+.wa-shell .wr-panel-heading h2,.wa-table-caption h2 { font-size:1.25rem; }
+.wa-report-preview h3,.wa-shortcuts h3 { font-size:1.125rem; }
+.wa-report-preview p,.wa-shortcuts p,.wa-related-row,.wa-report-summary span,
+.wa-report-steps strong,.wa-table-scroll td,.wa-distribution strong { font-size:var(--type-detail); }
+.wa-filters .wr-field>label { font-size:var(--type-meta); }
+.wa-filters .wr-searchbox input,.wa-filters .wr-field select,.wa-filters .wr-field input { font-size:var(--type-control); }
+.wa-table-scroll table { min-width:900px; }
+.wa-table-scroll th { font-size:var(--type-caption); letter-spacing:.02em; padding-block:17px; }
+.wa-table-scroll td .wr-person strong,.wa-image-cell strong { font-size:var(--type-detail); }
+.wa-table-scroll td .wr-person small,.wa-table-scroll td .text-link { font-size:var(--type-meta); }
+.wa-table-scroll td .wr-badge { font-size:var(--type-caption); }
+.wa-table-bottom .wr-pagination .button,.wa-table-bottom .wr-pagination>button:not(.button) { font-size:var(--type-meta); min-height:40px; }
+.wa-report-note { font-size:var(--type-control); }
+.wa-title,.wa-topbar,.wa-table-caption { line-height:1.5; }
+.wa-table-caption h2,.wa-topbar>div { min-width:0; }
+.wa-table-caption h2 { overflow-wrap:anywhere; }
+.wa-top-account { flex-shrink:0; }
+
+/* Motion has a purpose: entry, hover, press, loading and feedback. */
+.button { transition:transform var(--motion-fast) var(--ease-out),background-color var(--motion-fast),border-color var(--motion-fast),box-shadow var(--motion-fast); }
+.button:not(:disabled):active { transform:translateY(0) scale(.98); }
+.text-link,.card-link,.navbar nav a,.footer-links a,.wa-sidebar nav a { transition:color var(--motion-fast),background-color var(--motion-fast),border-color var(--motion-fast); }
+.text-link svg,.card-link svg,.round-arrow { transition:transform var(--motion-medium) var(--ease-out),background-color var(--motion-fast); }
+.text-link:hover svg,.card-link:hover svg { transform:translateX(4px); }
+.wr-field input,.wr-field select,.wr-field textarea,.wr-searchbox { transition:border-color var(--motion-fast),box-shadow var(--motion-fast),background-color var(--motion-fast); }
+.wr-tabs button,.wr-tabs a,.wr-settings>nav button { transition:color var(--motion-fast),border-color var(--motion-fast),background-color var(--motion-fast); }
+.wr-progress i,.wr-progress span { transition:width 400ms var(--ease-out); }
+.wr-modal[open] { animation:wr-dialog-in 240ms var(--ease-out); }
+.wr-modal::backdrop { animation:wr-backdrop-in 200ms ease-out; }
+.wr-toast { animation:wr-feedback-in 280ms var(--ease-out); }
+.button[aria-busy=true]::before { content:""; width:16px; height:16px; flex-shrink:0; border:2px solid currentColor; border-right-color:transparent; border-radius:50%; animation:wr-spin 700ms linear infinite; }
+.wr-loading-photo,.wr-loading-copy i { animation:wr-loading-pulse 1.6s ease-in-out infinite; }
+@keyframes wr-dialog-in { from { opacity:0; transform:translateY(8px) scale(.985); } to { opacity:1; transform:none; } }
+@keyframes wr-backdrop-in { from { opacity:0; } to { opacity:1; } }
+@keyframes wr-feedback-in { from { opacity:0; translate:0 10px; } to { opacity:1; translate:0 0; } }
+@keyframes wr-spin { to { rotate:360deg; } }
+@keyframes wr-loading-pulse { 50% { opacity:.5; } }
+@media(hover:hover) and (pointer:fine) {
+  .wr-location-card,.wr-post-card,.wa-metrics>a { transition:transform var(--motion-medium) var(--ease-out),box-shadow var(--motion-medium),border-color var(--motion-fast); }
+  .wr-location-card:hover,.wr-post-card:hover,.wa-metrics>a:hover { transform:translateY(-4px); box-shadow:0 14px 32px #173d3212; border-color:#248f704d; }
+  .wr-location-card img,.wr-post-image img,.story-image img,.story-small>img { transition:transform 600ms var(--ease-out); }
+  .wr-location-card:hover img,.wr-post-card:hover .wr-post-image img,.story-image:hover img,.story-small:hover>img { transform:scale(1.035); }
+  .wr-location-card,.wr-post-image,.story-small { overflow:hidden; }
+  .destination-card:hover .round-arrow { transform:translateX(3px); background:#ffffff18; }
+  .wa-table-scroll tbody tr { transition:background-color var(--motion-fast); }
+}
+@media(max-width:1200px) and (min-width:951px) { .wa-shell { grid-template-columns:248px minmax(0,1fr); } }
+@media(max-width:760px) {
+  :root { --type-body:1rem; }
+  .hero-copy p { font-size:var(--type-body); }
+  .section-intro { gap:24px; }
+  .wr-app .wr-tabs a,.wr-app .wr-tabs button { font-size:var(--type-detail); }
+  .wr-settings>nav button { font-size:var(--type-meta); }
+  .wr-reading p { font-size:1.0625rem; }
+}
+@media(max-width:600px) {
+  .trip-body h3 { font-size:1.375rem; min-height:0; }
+  .wr-breadcrumb { gap:8px; font-size:var(--type-caption); }
+  .wr-app .wr-mobile-filter { font-size:var(--type-detail); }
+  .wr-stepper li { font-size:var(--type-caption); line-height:1.5; }
+  .wr-app .wr-title h1 { line-height:1.2; }
+  .wa-metrics>a { padding:18px 14px; }
+  .wa-metrics small { flex-wrap:wrap; gap:4px; }
+  .wa-top-eyebrow { font-size:.6875rem; letter-spacing:.08em; }
+  .wa-topbar>div:first-of-type>strong { font-size:var(--type-meta); }
+  .wa-table-caption { flex-wrap:wrap; }
+  .footer-bottom { gap:18px; }
+}
+@media(hover:none) {
+  .button:hover,.trip-card:hover { transform:none; }
+  .trip-card:hover img,.destination-card:hover img,.wr-gallery button:hover img { transform:none; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *,*::before,*::after { animation:none!important; transition:none!important; }
+  .button:hover,.button:not(:disabled):active,.trip-card:hover,.wr-location-card:hover,.wr-post-card:hover,.wa-metrics>a:hover { transform:none; }
+  .trip-card:hover img,.destination-card:hover img,.wr-location-card:hover img,.wr-post-card:hover img,.story-image:hover img,.story-small:hover>img,.wr-gallery button:hover img { transform:none; }
+}

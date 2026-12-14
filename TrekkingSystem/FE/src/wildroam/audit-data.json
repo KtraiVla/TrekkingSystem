@@ -1,0 +1,282 @@
+[
+  {
+    "prompt": "00",
+    "title": "Master brief",
+    "route": "/",
+    "status": "Đã đối chiếu",
+    "note": "Giữ token trang chủ, vai trò theo chuyến; không thêm thanh toán/chat/admin. Bản này mô phỏng frontend."
+  },
+  {
+    "prompt": "01",
+    "title": "Design System & UI Kit",
+    "route": "/design-system",
+    "status": "Có giới hạn",
+    "note": "Có token, kiểu chữ, spacing, button size/state, field, modal, tooltip, alert, tabs, skeleton. Chưa có thư viện native Figma/variants."
+  },
+  {
+    "prompt": "02",
+    "title": "Trang chủ",
+    "route": "/",
+    "status": "Đã giữ thiết kế",
+    "note": "Dùng source gốc. Bổ sung điều hướng, guest navbar và badge thông báo; CSS trang chủ giữ nguyên."
+  },
+  {
+    "prompt": "03",
+    "title": "Khám phá địa điểm",
+    "route": "/locations",
+    "status": "Đã bổ sung",
+    "note": "Có tìm kiếm, bộ lọc, xem thêm, sắp xếp đánh giá/tên và Mới cập nhật. Admin lưu hoặc đổi trạng thái sẽ ghi updatedAt; bản ghi cũ chưa có ngày được xếp sau."
+  },
+  {
+    "prompt": "04",
+    "title": "Chi tiết địa điểm",
+    "route": "/locations/1",
+    "status": "Có giới hạn",
+    "note": "Đã có gallery và hộp thoại xem ảnh. Gallery dùng ảnh cover của địa điểm cùng hai ảnh phụ dùng chung; chưa có bộ ảnh riêng đã xác minh cho từng địa điểm."
+  },
+  {
+    "prompt": "05",
+    "title": "Khám phá chuyến đi",
+    "route": "/trips",
+    "status": "Đã bổ sung",
+    "note": "Khoảng ngày, bộ lọc, sort, chip, loại bỏ chuyến nháp/ẩn/hủy; đủ chỗ không có CTA tham gia."
+  },
+  {
+    "prompt": "06",
+    "title": "Chi tiết chuyến đi",
+    "route": "/trips/1",
+    "status": "Đã bổ sung",
+    "note": "Guest return, pending/rejected/cancelled, member/host, full, preview kế hoạch và ngân sách chỉ khi >0."
+  },
+  {
+    "prompt": "07",
+    "title": "Tạo chuyến đi",
+    "route": "/create",
+    "status": "Đã có frontend",
+    "note": "Ba bước, upload, kiểm tra, validation, quay lại, thành công, cảnh báo rời trang."
+  },
+  {
+    "prompt": "08",
+    "title": "Chỉnh sửa chuyến đi",
+    "route": "/edit/2",
+    "status": "Đã sửa",
+    "note": "Điền sẵn, quyền, trạng thái giới hạn, xác nhận ảnh hưởng; giữ nháp khi chỉnh sửa thay vì tự công khai."
+  },
+  {
+    "prompt": "09",
+    "title": "Quản lý thành viên",
+    "route": "/workspace/2/members",
+    "status": "Có giới hạn",
+    "note": "Có duyệt/từ chối/xóa, xác nhận và kiểm tra sức chứa. Chưa có trường ngày tham gia và chưa lưu thời điểm duyệt thành viên mới; ngày gửi yêu cầu không phải ngày tham gia."
+  },
+  {
+    "prompt": "10",
+    "title": "Tổng quan workspace",
+    "route": "/workspace/2/overview",
+    "status": "Đã bổ sung",
+    "note": "Timeline, vật dụng thiếu, tổng chi, thành viên, quick actions gồm ghi khoản chi."
+  },
+  {
+    "prompt": "11",
+    "title": "Lịch trình",
+    "route": "/workspace/2/schedule",
+    "status": "Đã bổ sung",
+    "note": "Nhóm theo ngày, tự sắp thứ tự thời gian, CRUD, giới hạn ngày trong chuyến, confirm xóa cụ thể."
+  },
+  {
+    "prompt": "12",
+    "title": "Vật dụng",
+    "route": "/workspace/2/packing",
+    "status": "Đã bổ sung",
+    "note": "Lọc trạng thái/người phụ trách; form có ready; người phụ trách được tick; organizer quản lý."
+  },
+  {
+    "prompt": "13",
+    "title": "Chi phí",
+    "route": "/workspace/2/expenses",
+    "status": "Đã bổ sung",
+    "note": "Tổng từ dữ liệu, lọc payer/category, CRUD/confirm/validation; giữ payer cũ khi thành viên rời nhóm."
+  },
+  {
+    "prompt": "14",
+    "title": "Cộng đồng",
+    "route": "/community",
+    "status": "Có giới hạn",
+    "note": "Có featured/list/search/pagination và đăng/sửa/xóa. Category chuyến đi đã có; category bài viết chưa có trường dữ liệu, ô chọn hay bộ lọc. Đặc tả hiện quy định DanhMuc cho ChuyenDi."
+  },
+  {
+    "prompt": "15",
+    "title": "Chi tiết bài viết",
+    "route": "/posts/1",
+    "status": "Có giới hạn",
+    "note": "Có cột đọc, tác giả, báo cáo/chia sẻ và bài liên quan. Đã hỗ trợ ảnh bìa; chưa có dữ liệu ảnh nội dung hoặc giao diện chèn/render ảnh xen kẽ trong bài."
+  },
+  {
+    "prompt": "16",
+    "title": "Hồ sơ",
+    "route": "/profile",
+    "status": "Đã sửa",
+    "note": "Cover, avatar, tab/stats/empty; không để chuyến riêng tư xuất hiện trong hồ sơ công khai; không lộ email/phone."
+  },
+  {
+    "prompt": "17",
+    "title": "Chuyến đi của tôi",
+    "route": "/my-trips",
+    "status": "Đã bổ sung",
+    "note": "Tab theo quyền/trạng thái, action, empty, pagination khi >6 chuyến."
+  },
+  {
+    "prompt": "18",
+    "title": "Yêu cầu tham gia",
+    "route": "/requests",
+    "status": "Đã bổ sung",
+    "note": "Đủ trạng thái, lời nhắn, pending cancel/confirm, approved workspace; không gửi trùng."
+  },
+  {
+    "prompt": "19",
+    "title": "Thông báo",
+    "route": "/notifications",
+    "status": "Đã bổ sung",
+    "note": "Read/unread, lọc, điều hướng, badge, tất cả đã đọc có feedback và empty đúng ngữ cảnh."
+  },
+  {
+    "prompt": "20",
+    "title": "Cài đặt tài khoản",
+    "route": "/settings",
+    "status": "Có giới hạn",
+    "note": "Avatar/profile save; password fields/show-hide/validation. Đổi mật khẩu chỉ mô phỏng, không có dịch vụ xác thực."
+  },
+  {
+    "prompt": "21",
+    "title": "Đăng nhập",
+    "route": "/login",
+    "status": "Có giới hạn",
+    "note": "Split layout, validation/loading/show-hide/return route; phiên mẫu Minh Anh, không xác thực email/password thật."
+  },
+  {
+    "prompt": "22",
+    "title": "Đăng ký",
+    "route": "/register",
+    "status": "Có giới hạn",
+    "note": "Validation/match/loading/success riêng + login; tạo hồ sơ mẫu, chưa tạo tài khoản backend."
+  },
+  {
+    "prompt": "23",
+    "title": "Trạng thái dùng chung",
+    "route": "/states",
+    "status": "Đã bổ sung",
+    "note": "11 nhóm trang có loading/empty/error & retry riêng, skeleton theo bố cục; confirm/action, field errors, success/warning/error/info."
+  },
+  {
+    "prompt": "24",
+    "title": "Rà soát toàn bộ file",
+    "route": "/audit",
+    "status": "Có giới hạn",
+    "note": "Đã rà soát source frontend và lưu checklist 00–39. Chưa truy cập/chỉnh được layer native trong cloud Figma."
+  },
+  {
+    "prompt": "25",
+    "title": "Sửa lệch style",
+    "route": "/design-system",
+    "status": "Đã rà soát",
+    "note": "Sử dụng token và component gốc; sửa nav contrast, focus, disabled, mobile; không thay palette theo master cũ."
+  },
+  {
+    "prompt": "26",
+    "title": "Khóa chất lượng thị giác",
+    "route": "/screens",
+    "status": "Đã rà soát",
+    "note": "Layout mỗi mục phù hợp nhiệm vụ, share component. Native Figma layer/constraints còn ngoài khả năng hiện tại."
+  },
+  {
+    "prompt": "27",
+    "title": "Khám phá địa điểm nâng cấp",
+    "route": "/locations",
+    "status": "Có giới hạn",
+    "note": "Đã có ngày cập nhật từ thao tác Admin và sắp xếp Mới cập nhật. Gallery phụ chưa phải bộ ảnh riêng đã xác minh tại từng địa điểm."
+  },
+  {
+    "prompt": "28",
+    "title": "Chi tiết địa điểm nâng cấp",
+    "route": "/locations/1",
+    "status": "Có giới hạn",
+    "note": "Gallery, một review/người/địa điểm, phân bố sao. Review cũ thiếu ngày được ghi rõ; review mới lưu ngày thực tế."
+  },
+  {
+    "prompt": "29",
+    "title": "Khám phá chuyến đi nâng cấp",
+    "route": "/trips",
+    "status": "Đã bổ sung",
+    "note": "Khoảng ngày, filters/mobile modal, sort/chips/empty/loading/error; tách trạng thái public/private."
+  },
+  {
+    "prompt": "30",
+    "title": "Chi tiết chuyến đi nâng cấp",
+    "route": "/trips/1",
+    "status": "Đã rà soát",
+    "note": "Các trạng thái CTA có tình huống kiểm thử tại thư viện; hidden chỉ host, cancelled/completed không tham gia mới."
+  },
+  {
+    "prompt": "31",
+    "title": "Form chuyên nghiệp",
+    "route": "/create",
+    "status": "Có giới hạn",
+    "note": "Stepper, preview, impact/unsaved confirm, field errors. Chưa có server error thực vì chưa tích hợp API."
+  },
+  {
+    "prompt": "32",
+    "title": "Workspace đầy đủ",
+    "route": "/workspace/2/overview",
+    "status": "Có giới hạn",
+    "note": "Đủ 5 tab, quick actions, grouped timeline, packing/expense filters và quyền; đóng đăng ký không bị gán sai thành nháp. Enum đặc tả chưa có trạng thái đóng đăng ký riêng: chưa khôi phục nút đóng trước khi thống nhất cách biểu diễn."
+  },
+  {
+    "prompt": "33",
+    "title": "Cộng đồng nâng cấp",
+    "route": "/community",
+    "status": "Có giới hạn",
+    "note": "Có bố cục editorial, phân trang, báo cáo và ảnh bìa. Chưa triển khai danh mục bài viết và ảnh xen kẽ thân bài; không phải chỉ thiếu dữ liệu mẫu."
+  },
+  {
+    "prompt": "34",
+    "title": "Hồ sơ và hành trình cá nhân",
+    "route": "/profile",
+    "status": "Đã sửa",
+    "note": "Privacy, tabs/empty/actions, requests messages và pagination; không trust score hoặc role tài khoản organizer."
+  },
+  {
+    "prompt": "35",
+    "title": "Thông báo & cài đặt nâng cấp",
+    "route": "/notifications",
+    "status": "Có giới hạn",
+    "note": "Read feedback, local save; chưa có email hoặc xác thực bảo mật backend."
+  },
+  {
+    "prompt": "36",
+    "title": "Auth nâng cấp",
+    "route": "/register",
+    "status": "Có giới hạn",
+    "note": "Split desktop, form mobile, validation/loading/success; không thêm social/OTP hoặc quên mật khẩu giả."
+  },
+  {
+    "prompt": "37",
+    "title": "Responsive & interaction",
+    "route": "/screens",
+    "status": "Đã kiểm tra",
+    "note": "Desktop/mobile/tablet được kiểm tra; focus-visible, reduced-motion, keyboard avatar menu, modal Escape, tabs cuộn."
+  },
+  {
+    "prompt": "38",
+    "title": "Kiểm thử nghiệp vụ",
+    "route": "/states",
+    "status": "Đã mở rộng",
+    "note": "Bộ test có guest/login return, request approval, planning CRUD, review/report, notices/settings, các trạng thái trip/request."
+  },
+  {
+    "prompt": "39",
+    "title": "Review cuối",
+    "route": "/audit",
+    "status": "Có giới hạn",
+    "note": "Frontend build/typecheck và kiểm tra browser; ghi cụ thể dữ liệu/API/Figma còn thiếu. Không tuyên bố hoàn tất native Figma."
+  }
+]
